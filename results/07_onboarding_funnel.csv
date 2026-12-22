@@ -1,0 +1,6 @@
+step,stage,panelists,pct_of_recruited,pct_of_previous_step
+1,Recruited,4306,100.0,
+2,Reported in week 1 or 2,4047,94.0,94.0
+3,Reported 3+ of first 4 weeks,3559,82.7,87.9
+4,Still on panel at day 90,3029,70.3,85.1
+5,Still on panel at day 365,2041,47.4,67.4

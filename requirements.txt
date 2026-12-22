@@ -1,0 +1,2 @@
+# Only needed for scripts/make_charts.py. Data generation and queries use the standard library.
+matplotlib>=3.8

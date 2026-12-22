@@ -1,0 +1,4 @@
+# The database is rebuilt by scripts/generate_data.py (about 25 MB)
+data/*.db
+__pycache__/
+.DS_Store
